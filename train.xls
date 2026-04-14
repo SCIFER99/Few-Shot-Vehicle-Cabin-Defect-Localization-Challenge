@@ -1,0 +1,11 @@
+image_id,class,x_center,y_center,width,height
+train_0,no_damage,,,,
+train_1,damage,0.55359,0.641532,0.054184,0.07261
+train_2,damage,0.542487,0.610017,0.060091,0.083887
+train_3,damage,0.886946,0.343718,0.046908,0.150006
+train_4,damage,0.85835,0.338601,0.057873,0.10624
+train_5,damage,0.728222,0.706688,0.065474,0.07426
+train_6,no_damage,,,,
+train_7,damage,0.584288,0.665653,0.090187,0.0705
+train_8,damage,0.848436,0.29551,0.037873,0.075708
+train_9,no_damage,,,,

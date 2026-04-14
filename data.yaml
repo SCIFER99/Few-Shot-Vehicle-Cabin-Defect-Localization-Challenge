@@ -1,0 +1,6 @@
+
+path: C:\Users\ttarv\Few-Shot Vehicle Cabin Defect Localization Challenge\public
+train: train_images
+val: test_images
+names:
+  0: damage
